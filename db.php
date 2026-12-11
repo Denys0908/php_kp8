@@ -7,7 +7,7 @@ ini_set('display_errors', '0');
 // Параметри підключення до MySQL (конфігураційний блок)
 $dbHost = '127.0.0.1';
 $dbPort = '3306';
-$dbName = 'practicum';
+$dbName = 'practicum8';
 $dbUser = 'root';
 $dbPass = '';
 $dbCharset = 'utf8mb4';
